@@ -1,4 +1,4 @@
-# ScamShield 🛡️
+# ScamShield
 
 **Paste a job post, find out if it is a scam, and see why.**
 An end-to-end machine learning product built in the Syrian AI Community ML session: data → model → evaluation → API → app.
