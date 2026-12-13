@@ -1,0 +1,26 @@
+{
+  "name": "03_logreg",
+  "model": "logreg",
+  "params": {},
+  "description": "TF-IDF + logistic regression, balanced class weights.",
+  "cv": {
+    "precision": 0.8283582089552238,
+    "recall": 0.7762237762237763,
+    "f1": 0.8014440433212996,
+    "accuracy": 0.9828044395810536,
+    "pr_auc": 0.8597522436166156,
+    "threshold": 0.6896350083646879,
+    "confusion_matrix": [
+      [
+        12130,
+        92
+      ],
+      [
+        128,
+        444
+      ]
+    ]
+  },
+  "seconds": 27.9,
+  "created_at": "2026-12-12T11:36:53"
+}

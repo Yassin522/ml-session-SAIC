@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+
+:root {
+  --ice: #f8f5ff;
+  --ink: #1e1b2e;
+  --pink: #e11d6a;
+  --amber: #f5b13d;
+  --safe: #16a34a;
+  --card: #ffffff;
+  --muted: #564e6b;
+}
+
+html, body, [class*="css"], .stMarkdown, .stTextArea textarea, .stTextInput input {
+  font-family: "Inter", system-ui, sans-serif;
+}
+h1, h2, h3, .brand, .score { font-family: "Inter", sans-serif; }
+
+.block-container { padding-top: 1.5rem; max-width: 1180px; }
+#MainMenu, footer { visibility: hidden; }
+
+/* Hero band */
+.hero {
+  background: var(--ink); color: #fff; border-radius: 22px;
+  padding: 28px 32px; margin-bottom: 22px; position: relative; overflow: hidden;
+}
+.hero::after {
+  content: ""; position: absolute; right: -60px; top: -60px; width: 260px; height: 260px;
+  border-radius: 50%; background: radial-gradient(circle at 35% 35%, #a855f7, #7e22ce);
+  opacity: .9;
+}
+.brand { font-size: 44px; font-weight: 700; line-height: 1.05; margin: 0; position: relative; z-index: 1; }
+.hero p { color: #b3aac9; font-size: 17px; max-width: 560px; margin: 8px 0 0; position: relative; z-index: 1; }
+
+/* Cards */
+.card {
+  background: var(--card); border-radius: 18px; padding: 22px 24px;
+  box-shadow: 0 1px 0 rgba(46,28,84,.06), 0 8px 24px rgba(46,28,84,.06); margin-bottom: 16px;
+}
+.card h3 { margin: 0 0 10px; font-size: 20px; }
+
+/* Risk gauge */
+.gauge { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.ring {
+  --p: 0; --c: var(--safe);
+  width: 150px; height: 150px; border-radius: 50%; flex: none;
+  background: conic-gradient(var(--c) calc(var(--p) * 1%), #f1ecfa 0);
+  display: grid; place-items: center;
+}
+.ring > div {
+  width: 114px; height: 114px; border-radius: 50%; background: var(--card);
+  display: grid; place-items: center; text-align: center;
+}
+.score { font-size: 36px; font-weight: 700; line-height: 1; }
+.score small { display: block; font: 500 13px "Inter", sans-serif; color: var(--muted); margin-top: 4px; }
+
+.badge { display: inline-block; padding: 6px 14px; border-radius: 999px; font-weight: 600; font-size: 15px; color: #fff; }
+.badge.High { background: var(--pink); }
+.badge.Medium { background: var(--amber); color: var(--ink); }
+.badge.Low { background: var(--safe); }
+.verdict { font-size: 22px; font-weight: 700; margin: 10px 0 4px; font-family: "Inter", sans-serif; }
+.muted { color: var(--muted); font-size: 15px; }
+
+/* Flags and words */
+.flag { display: flex; gap: 10px; padding: 10px 0; border-bottom: 1px solid #e5def3; font-size: 15px; }
+.flag:last-child { border-bottom: 0; }
+.flag b { color: var(--pink); }
+.chip {
+  display: inline-block; margin: 4px 6px 0 0; padding: 4px 10px; border-radius: 8px;
+  background: #ffe4f0; color: #88003c; font-weight: 600; font-size: 14px;
+}
+mark.sus { background: #ffb7d5; color: inherit; padding: 0 2px; border-radius: 4px; }
+.post { font-size: 15px; line-height: 1.6; max-height: 260px; overflow-y: auto; }
+
+.stButton > button[kind="primary"] {
+  border-radius: 12px; height: 48px; font-weight: 600; font-size: 16px;
+}
+.stTabs [data-baseweb="tab"] { font-weight: 600; font-size: 16px; }
+.foot { color: var(--muted); font-size: 13px; text-align: center; margin-top: 28px; }

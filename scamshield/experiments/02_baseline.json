@@ -1,0 +1,26 @@
+{
+  "name": "02_baseline",
+  "model": "baseline",
+  "params": {},
+  "description": "Always says 'real'. The score to beat.",
+  "cv": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "accuracy": 0.9552915429107394,
+    "pr_auc": 0.04470845708926059,
+    "threshold": 0.5,
+    "confusion_matrix": [
+      [
+        12222,
+        0
+      ],
+      [
+        572,
+        0
+      ]
+    ]
+  },
+  "seconds": 0.0,
+  "created_at": "2026-12-12T11:35:56"
+}

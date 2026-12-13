@@ -1,0 +1,26 @@
+{
+  "name": "04_random_forest",
+  "model": "random_forest",
+  "params": {},
+  "description": "300 trees, balanced class weights.",
+  "cv": {
+    "precision": 0.8122362869198312,
+    "recall": 0.6730769230769231,
+    "f1": 0.7361376673040153,
+    "accuracy": 0.9784273878380491,
+    "pr_auc": 0.8158728001736038,
+    "threshold": 0.3772944182901733,
+    "confusion_matrix": [
+      [
+        12133,
+        89
+      ],
+      [
+        187,
+        385
+      ]
+    ]
+  },
+  "seconds": 27.5,
+  "created_at": "2026-12-12T11:38:31"
+}

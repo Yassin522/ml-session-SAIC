@@ -1,0 +1,87 @@
+{
+  "experiment": "03_logreg",
+  "model": "logreg",
+  "params": {},
+  "cv": {
+    "precision": 0.8283582089552238,
+    "recall": 0.7762237762237763,
+    "f1": 0.8014440433212996,
+    "accuracy": 0.9828044395810536,
+    "pr_auc": 0.8597522436166156,
+    "threshold": 0.6896350083646879,
+    "confusion_matrix": [
+      [
+        12130,
+        92
+      ],
+      [
+        128,
+        444
+      ]
+    ]
+  },
+  "test": {
+    "precision": 0.8421052631578947,
+    "recall": 0.7832167832167832,
+    "f1": 0.8115942028985508,
+    "accuracy": 0.9837449202875899,
+    "pr_auc": 0.8764264884245171,
+    "threshold": 0.6896350083646879,
+    "confusion_matrix": [
+      [
+        3035,
+        21
+      ],
+      [
+        31,
+        112
+      ]
+    ]
+  },
+  "leaderboard": [
+    {
+      "experiment": "03_logreg",
+      "model": "logreg",
+      "f1": 0.8014440433212996,
+      "precision": 0.8283582089552238,
+      "recall": 0.7762237762237763,
+      "pr_auc": 0.8597522436166156,
+      "threshold": 0.6896350083646879,
+      "seconds": 27.9,
+      "description": "TF-IDF + logistic regression, balanced class weights."
+    },
+    {
+      "experiment": "05_xgboost",
+      "model": "xgboost",
+      "f1": 0.7795698924731183,
+      "precision": 0.7996323529411765,
+      "recall": 0.7604895104895105,
+      "pr_auc": 0.8451007236265249,
+      "threshold": 0.5008857250213623,
+      "seconds": 103.8,
+      "description": "200 boosted trees, scale_pos_weight for the imbalance."
+    },
+    {
+      "experiment": "04_random_forest",
+      "model": "random_forest",
+      "f1": 0.7361376673040153,
+      "precision": 0.8122362869198312,
+      "recall": 0.6730769230769231,
+      "pr_auc": 0.8158728001736038,
+      "threshold": 0.3772944182901733,
+      "seconds": 27.5,
+      "description": "300 trees, balanced class weights."
+    },
+    {
+      "experiment": "02_baseline",
+      "model": "baseline",
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "pr_auc": 0.04470845708926059,
+      "threshold": 0.5,
+      "seconds": 0.0,
+      "description": "Always says 'real'. The score to beat."
+    }
+  ]
+}
