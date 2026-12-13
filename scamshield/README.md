@@ -7,12 +7,31 @@ An end-to-end machine learning product built in the Syrian AI Community ML sessi
 User → Streamlit app → FastAPI /predict → features + trained model → risk score + red flags → User
 ```
 
+## Get the dataset
+The data files are not in this repo (they are too large for GitHub). Download them once:
+
+1. Download `fake_job_postings.csv` (about 48 MB) from Kaggle:
+   [Real / Fake Job Posting Prediction](https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction).
+   Or use the Kaggle CLI (needs a Kaggle API token in `~/.kaggle/kaggle.json`):
+   ```bash
+   pip install kaggle
+   kaggle datasets download -d shivamb/real-or-fake-fake-jobposting-prediction -p data --unzip
+   ```
+2. Check that the file is at `data/fake_job_postings.csv`.
+3. Build the class file:
+   ```bash
+   python scripts/prepare_data.py
+   ```
+   This writes `data/job_posts.csv`: duplicates removed, plus the leakage-game column `flagged_by_moderator_later`.
+
+The trained model in `models/` is already in the repo, so the app runs without the dataset. You only need the data for the notebooks and for retraining. More about the columns in [data/README.md](data/README.md).
+
 ## Quick start
 ```bash
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-python scripts/prepare_data.py     # once: builds data/job_posts.csv (see data/README.md)
+python scripts/prepare_data.py     # once, after downloading the dataset (see above)
 python -m src.train                # runs every experiment + selects the best (same as notebooks 02 to 06)
 streamlit run app/app.py           # the product, at http://localhost:8501
 ```
